@@ -3,7 +3,7 @@ modules:
       repos:
         copr:
           enable:
-            - craftidore/wayblueorg-hyprland
+            - nett00n/hyprland
       install:
         install-weak-deps: false
         packages:
